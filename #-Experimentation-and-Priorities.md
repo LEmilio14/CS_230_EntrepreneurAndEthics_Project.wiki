@@ -1,0 +1,4 @@
+# Experimentation
+
+1. * * * * * As our first experiment, we are going to launch the first game in an online platform called itch.io where we can create an account for free and it let us distribute our game for free. We can even set a minimum price for our game which will give flexibility to some users that can not pay the full price for our games. By launching our game in this online platform we believe that we are going to create an audience that will be attracted to our games and vision. While the game is on this online platform we can also get feedback from the users that try our game. This feedback is really important to us because this way we are listening to the community and it lets us know what things they want to see while playing our video games. 
+* * * * * As I said earlier this online platform is going to be useful for us in order to make our company known for entertaining and informative games.
