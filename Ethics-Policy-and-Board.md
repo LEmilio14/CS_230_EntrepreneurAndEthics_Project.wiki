@@ -3,5 +3,5 @@ Our company is aware of the tremendous effect our projects have on the public. O
 
 # Principles of Antivirus Co.
 
-1. **Have Accurate Medical Information:** 
- a. Ensure information included is up to date and will include accurate tools, information on illness, and procedures for illnesses. 
+1. **Have Accurate Medical Information:**
+> a. Ensure information included is up to date and will include accurate tools, information on illness, and procedures for illnesses. 
