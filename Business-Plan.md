@@ -2,15 +2,7 @@
 Antivirus Co.
 
 # B. Long-term Vision Statement:
-1. The goal of this company is to educate society on health awareness through the
-concept of gaming. Antivirus Co. is an advanced gaming company that utilizes
-simulation, in which gamers experience distinct journeys to discover different
-vaccinations for their respective virus. Through trials and tribulations, the gamers
-are placed in various scenarios, where they use their knowledge to make the
-appropriate decisions in finding the vaccination. In addition to this, the videogame
-provides hints on how to contain the virus and avoid becoming ill. Gamers will
-then be capable of utilizing the comprehension they acquired from the game to
-prevent the spread of deadly viruses in real-life situations.
+1. The goal of this company is to educate society on health awareness through the concept of gaming. Antivirus Co. is an advanced gaming company that utilizes simulation, in which gamers experience distinct journeys to discover different vaccinations for their respective virus. Through trials and tribulations, the gamers are placed in various scenarios, where they use their knowledge to make the appropriate decisions in finding the vaccination. In addition to this, the videogame provides hints on how to contain the virus and avoid becoming ill. Gamers will then be capable of utilizing the comprehension they acquired from the game to prevent the spread of deadly viruses in real-life situations.
 
 2. This idea was inspired by the expanding of the Coronavirus, as this event has
 exemplified the lethal results that can transpire from the spreading of a single
