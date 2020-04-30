@@ -18,4 +18,4 @@ Our company is aware of the tremendous effect our projects have on the public. O
 # Antivirus Co. Board Members
 
 1. Siddharth Banerjee
-<img src = "https://pbs.twimg.com/profile_images/605530093285343232/qM0nm-KJ_400x400.jpg" width = "300" height = "300">
+<img src = "https://pbs.twimg.com/profile_images/605530093285343232/qM0nm-KJ_400x400.jpg" width = "200" height = "200">
