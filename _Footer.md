@@ -1,1 +1,1 @@
-<img src = "https://cdn.clipart.email/d31b81a89779d2edffd8cbe7fe38d1a4_game-logo-icon-at-vectorifiedcom-collection-of-game-logo-icon-_920-541.jpeg" width = "500" height = "300">
+<img src = "https://cdn.clipart.email/d31b81a89779d2edffd8cbe7fe38d1a4_game-logo-icon-at-vectorifiedcom-collection-of-game-logo-icon-_920-541.jpeg" width = "200" height = "100">
